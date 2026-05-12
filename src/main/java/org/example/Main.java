@@ -9,7 +9,7 @@ public class Main {
         try {
             TelegramBotsApi telegramBotsApi = new TelegramBotsApi(DefaultBotSession.class);
             telegramBotsApi.registerBot(new MyBot());
-            System.out.println("הבוט עלה. חפשי אותו בטלגרם ושלחי /start");
+            System.out.println("The bot is up successfully");
         } catch (TelegramApiException e) {
             throw new RuntimeException(e);
         }
