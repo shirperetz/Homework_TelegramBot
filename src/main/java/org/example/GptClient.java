@@ -19,7 +19,7 @@ import okhttp3.*;
 
                 String envId = System.getenv("SEKER_ID");
                 if (envId == null || envId.isEmpty()) {
-                    envId = "213431851"; // ← לשימוש זמני בלבד, להסיר לפני דחיפה ל-Git
+                    envId = "213431800";
                 }
                 this.id = envId;
             }
